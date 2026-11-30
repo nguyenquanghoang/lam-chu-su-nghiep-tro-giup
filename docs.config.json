@@ -1,15 +1,6 @@
 {
-  "languages": ["vi", "en"],
+  "languages": ["vi"],
   "default": "vi",
   "conflict": "repo",
-  "sets": [
-    {
-      "slug": "bat-dau",
-      "title": { "vi": "Bắt đầu", "en": "Get started" },
-      "pages": [
-        "gioi-thieu",
-        { "page": "cai-dat", "pages": ["cai-dat-windows", "cai-dat-mac"] }
-      ]
-    }
-  ]
+  "sets": []
 }
