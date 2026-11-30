@@ -1,6 +1,33 @@
 {
-  "languages": ["vi"],
-  "default": "vi",
-  "conflict": "repo",
-  "sets": []
+    "languages": [
+        "vi"
+    ],
+    "default": "vi",
+    "conflict": "repo",
+    "sets": [
+        {
+            "slug": "huan-luyen-lam-chu-su-nghiep",
+            "title": "Trợ giúp học viên",
+            "pages": [
+                {
+                    "page": "bat-dau-hoc",
+                    "pages": [
+                        "bat-dau-huan-luyen"
+                    ]
+                },
+                {
+                    "page": "tai-khoan",
+                    "pages": [
+                        "khong-dang-nhap-duoc"
+                    ]
+                },
+                {
+                    "page": "thanh-toan-ho-tro",
+                    "pages": [
+                        "ho-tro-thanh-toan"
+                    ]
+                }
+            ]
+        }
+    ]
 }
